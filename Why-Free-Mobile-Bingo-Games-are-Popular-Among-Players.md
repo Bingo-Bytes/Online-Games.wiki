@@ -2,6 +2,8 @@ Ever since the launch of free mobile bingo games, industry has seen the rage amo
 
 * First of all it's the age of technology driven generation who prefers to be smart and efficient. Anything which comes in a small size attracts them. Therefore, when the most popular games arrived on mobile, the generation welcomes them with both hands and showed their immense amount of love. It leads to the maximum number of players on mobile platform who are playing regularly.
 
+                       ![free mobile bingo games](https://pbs.twimg.com/media/CNanvNZUsAAmtwU.jpg)
+
 * Secondly, free mobile bingo games come without any strings attached. It means that players can play them without spending anything from their pockets. Most of the sites offer free signup bonus which leads them to free rooms where they can play games round the clock. Over the top, free promotions make the entire mobile gaming experience much more rewarding and entertaining.
  	
 * Thirdly, players don't need to make much effort while playing free mobile bingo games. To start they just need to download the app of the site and get started by filling up the registration form. Whenever they feel like to play they just need to open the app and get started. It has been made as simple as that.
